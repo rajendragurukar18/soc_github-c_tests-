@@ -1,0 +1,10 @@
+soc_mmu_basic_test           5 
+soc_mmu_satp_test            5 
+soc_mmu_dtlb_test            5 
+soc_mmu_itlb_test            5 
+soc_mmu_asid_test            5 
+soc_mmu_sfence_test          5 
+soc_mmu_invalid_pte_test     5 
+soc_mmu_timeout_test         5 
+soc_mmu_cntx_switch_test     5 
+soc_mmu_tlb_replace_test     5 
